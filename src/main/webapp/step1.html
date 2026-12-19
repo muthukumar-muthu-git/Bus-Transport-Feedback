@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bus Transport Feedback</title>
+
+<style>
+    body {
+        font-family: Arial;
+        background: linear-gradient(120deg, #141e30, #243b55);
+        margin: 0;
+        padding: 30px;
+    }
+
+    .container {
+        max-width: 400px;
+        margin: 50px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #243b55;
+    }
+
+    label {
+        display: block;
+        font-weight: bold;
+        margin-top: 15px;
+    }
+
+    input, select {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 12px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 20px;
+        background: #243b55;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Bus Transport Feedback</h2>
+
+<form action="FeedbackServlet" method="post">
+
+    <input type="hidden" name="step" value="1">
+
+    <label>Passenger Name</label>
+    <input type="text" name="name" required>
+
+    <label>Bus Route</label>
+    <select name="route" required>
+        <option value="">Select Route</option>
+        <option>Gandhipuram - Karpagam</option>
+        <option>Ukkadam - Karpagam</option>
+        <option>Pollachi - Karpagam</option>
+    </select>
+
+    <label>Bus Number</label>
+    <input type="text" name="busno" required>
+
+    <button type="submit">Next</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
